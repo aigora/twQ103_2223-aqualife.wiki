@@ -34,11 +34,11 @@ Dependiendo de que opción quieras llevar a cabo, debes poner su numero correspo
 
 ## Comparar datos con otro archivo.
 
-Para poder llevar a cabo esta operación, debes elegir la opción 10 del menú. Una vez elegida la opción volverá a salir los archivos anteriores para poder elegir los datos de la localidad que quieres comparar con la previamente elegida al principio.
+Para poder llevar a cabo esta operación, debes elegir la opción 10 del menú. Una vez elegida la opción volverá a salir los archivos anteriores para poder elegir una localidad nueva con la que quieres comparar los datos de la elegida al principio.
 
 <img width="982" alt="Captura de pantalla 2023-05-21 a las 0 03 25" src="https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/491061dd-4c3b-4974-bebd-2c15f8757b96">
 
-Una vez elegida la segunda localidad, sale un menú de opciones para poder elegir que tipo de datos quieres comparar. Las opciones son:
+Una vez elegido el archivo, sale un menú de opciones para poder elegir que tipo de datos quieres comparar. Las opciones son:
 <img width="981" alt="Captura de pantalla 2023-05-21 a las 0 06 24" src="https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/363b6263-7944-4883-ba0c-290928dbbf9d">
 
 
