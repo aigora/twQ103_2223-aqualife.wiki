@@ -41,7 +41,7 @@ Para poder llevar a cabo esta operación, debe elegir la opción 10 del menú. U
 Una vez elegido el archivo, sale un menú de opciones para poder elegir que tipo de datos quiere comparar. Las opciones son:
 <img width="981" alt="Captura de pantalla 2023-05-21 a las 0 06 24" src="https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/363b6263-7944-4883-ba0c-290928dbbf9d">
 
-## SALIR
+## SALIDA
 Para salir del programa puede elegir la opción 11 del menú, o bien si previamente le ha dado a la opción 10, después de haber elegido el archivo con el que quiera comprar los datos, puede elegir la opción 5 que es de salida.
 
 
