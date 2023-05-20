@@ -1,8 +1,7 @@
 Welcome to the twQ103_2223-aqualife wiki!
 
 
-![Screenshot 2023-05-21 at 00-31-48 (1) WhatsApp](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/6e252eaa-9e37-4257-b6b9-18012edbadf1)
-
+![Screenshot 2023-05-21 at 00-31-48 (1) WhatsApp](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/cb29b2d0-2ce6-4fca-88d1-129af15f1ec9)
 
 
 # ¿DE QUE TRATA AQUALIFE?
