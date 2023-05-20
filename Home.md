@@ -21,4 +21,9 @@ El menú de este programa tiene varias opciones a elegir que son:
    7. Imprimir los datos de la fuente con el pH mas alto.
    8. Imprimir los datos de la fuente con el pH mas bajo.
    9. ¿Cual es la fuente con el agua menos turbia?. Conozca sus datos
-Dependiendo de que opción quieres llevar a cabo, pones su numero correspondiente en el programa. Dependiendo de que opción elijas te preguntará.
+   10. Salir del programa.
+
+Dependiendo de que opción quieres llevar a cabo, pones su numero correspondiente en el programa.Las opciones del menú, toda la información que cojan es del fichero que se ha elegido anteriormente.
+
+## 
+
