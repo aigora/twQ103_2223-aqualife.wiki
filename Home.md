@@ -47,7 +47,7 @@ Una vez elegido el archivo, sale un menú de opciones para poder elegir que tipo
 <img width="981" alt="Captura de pantalla 2023-05-21 a las 0 06 24" src="https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/363b6263-7944-4883-ba0c-290928dbbf9d">
 
 ## SALIDA
-Para salir del programa puede elegir la opción 11 del menú, o bien si previamente le ha dado a la opción 10, después de haber elegido el archivo con el que quiera comprar los datos, puede elegir la opción 5 que es de salida.
+Para salir del programa puede elegir la opción 11 del menú, o bien si previamente le ha dado a la opción 10, después de haber elegido el archivo con el que quiera comparar los datos, puede elegir la opción 5 que es de salida.
 
 
 
