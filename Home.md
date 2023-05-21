@@ -17,7 +17,7 @@ Pero si está registrado el acceso será permitido.
 ![PHOTO-2023-05-20-23-17-33](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/787e7618-298e-41a4-bd1f-b08b98286411)
 
 ## ARCHIVO
-Una vez dentro del programa, elegirá el archivo correspondiente dependiendo de donde sea la fuente o las fuentes de las que quiera obtener su información. Es decir, da elegir entre los siguientes archivos: Arganzuela.txt, Carabanchel.txt, Barajas.txt, Lavapies.txt, Chamartin.txt y RoquetasDeMar.txt . Una vez elegido el archivo, el programa almacena y estructura la información contenida en el fichero. 
+Una vez dentro del programa, elegirá el archivo correspondiente dependiendo de donde sea la fuente o las fuentes de las que quiera obtener su información. Es decir, da elegir entre los siguientes archivos: Arganzuela.txt, Carabanchel.txt, Barajas.txt, Lavapies.txt, Chamartin.txt y RoquetasDeMar.txt . Una vez elegido el archivo, el programa almacena y estructura la información contenida en ese fichero. 
 
 ![PHOTO-2023-05-20-23-20-58](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/2ea85c11-40a3-4538-86b6-3f0c4fa78ab6)
 
@@ -47,7 +47,4 @@ Al elegir el archivo, sale un menú de opciones para poder elegir que tipo de da
 <img width="981" alt="Captura de pantalla 2023-05-21 a las 0 06 24" src="https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/363b6263-7944-4883-ba0c-290928dbbf9d">
 
 ## SALIDA
-Para salir del programa puede elegir la opción 11 del menú, o bien si previamente le ha dado a la opción 10, después de haber elegido el archivo con el que quiera comparar los datos, puede elegir la opción 5 para volver al menú y darle a la opción 11.
-
-
-
+Para salir del programa desde el menú principal tendrá la opción 11. Si se encuentra en el submenú que le abre la opción 10, deberá elegir la opción 5 para volver y darle de nuevo a la opción 11.
