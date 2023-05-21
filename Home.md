@@ -17,7 +17,7 @@ Pero si está registrado el acceso será permitido.
 ![PHOTO-2023-05-20-23-17-33](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/787e7618-298e-41a4-bd1f-b08b98286411)
 
 ## ARCHIVO
-Una vez dentro del programa, elegirá el archivo correspondiente dependiendo de donde sea la fuente o las fuentes de las que quiera obtener su información. Es decir, da elegir entre los siguientes archivos: Arganzuela.txt, Carabanchel.txt, Barajas.txt, Lavapies.txt, Chamartin.txt y RoquetasDeMar.txt . Una vez elegido el archivo, el programa almacena y estructura la información contenida en ese fichero. 
+Una vez dentro del programa, elegirá el archivo correspondiente dependiendo de donde sea la fuente o las fuentes de las que quiera obtener su información. Es decir, da elegir entre los siguientes archivos: Arganzuela.txt, Carabanchel.txt, Barajas.txt, Lavapies.txt, Chamartin.txt y RoquetasDeMar.txt . Una vez elegido el archivo, el programa almacena y estructura la información contenida en el fichero. 
 
 ![PHOTO-2023-05-20-23-20-58](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/2ea85c11-40a3-4538-86b6-3f0c4fa78ab6)
 
