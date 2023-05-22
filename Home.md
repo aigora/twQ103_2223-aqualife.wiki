@@ -8,11 +8,13 @@ Welcome to the twQ103_2223-aqualife wiki!
 Aqualife es un programa informático capaz de darle información sobre las fuentes localizadas en las siguientes zonas: Arganzuela, Barajas, Carabanchel, Lavapiés, Chamartín y Roquetas de Mar. Además de la información de las fuentes de Madrid, se proporciona también sobre fuentes de Roquetas de Mar localizado en Almería, debido a las interesantes diferencias de las características de sus respectivas aguas. Los datos que puede proporcionar este programa sobre las fuentes localizadas en las zonas nombradas anteriormente son: turbidez, pH, conductividad y coliformes. Además, es capaz de comparar los datos de distintas localidades, calcular la media de todos los datos, elegir la fuente con mayor o menor pH de la zona y decir la fuente con menos turbidez de la localidad elegida.
 
 ## IDENTIFICACIÓN
+El programa empieza entrando al archivo Accesoaqualife.
 El usuario tiene que estar previamente asignado con una cuenta para poder acceder al programa, si no está registrado el acceso será denegado.
+Si necesita obtener una cuenta y contraseña desde cero, necesitará contactar con Aqualife y la empresa se las proporcionará.
 
 ![PHOTO-2023-05-20-23-18-58](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/881bb7bf-348e-4aa3-af55-be813b64d620)
 
-Pero si está registrado el acceso será permitido.
+Pero si está registrado el acceso será permitido y le llevará al archivo AND.
 
 ![PHOTO-2023-05-20-23-17-33](https://github.com/aigora/twQ103_2223-aqualife/assets/130643660/787e7618-298e-41a4-bd1f-b08b98286411)
 
